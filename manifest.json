@@ -1,0 +1,10 @@
+{
+  "name": "Kamiso Bakery",
+  "short_name": "Kamiso Bakery",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff8ec",
+  "theme_color": "#6f321c",
+  "description": "Kamiso Bakery online shop",
+  "icons": []
+}
